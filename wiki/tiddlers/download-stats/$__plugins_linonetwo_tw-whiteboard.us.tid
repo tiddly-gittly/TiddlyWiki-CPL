@@ -1,0 +1,5 @@
+title: $:/cpl/download-stats/$__plugins_linonetwo_tw-whiteboard
+plugin-title: $:/plugins/linonetwo/tw-whiteboard
+type: application/json
+
+{"downloadCount":3,"lastUpdated":"2026-12-01T08:13:42.634Z","downloadsByIp":{"183.198.250.19":"2026-08-30T01:31:47.245Z","59.49.12.114":"2026-09-16T05:03:03.522Z","188.166.228.108":"2026-12-01T08:13:42.634Z"}}
