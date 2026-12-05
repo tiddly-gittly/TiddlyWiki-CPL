@@ -2,4 +2,4 @@ title: $:/cpl/download-stats/$__plugins_kookma_refnotes
 plugin-title: $:/plugins/kookma/refnotes
 type: application/json
 
-{"downloadCount":2,"lastUpdated":"2026-11-24T03:08:44.991Z","downloadsByIp":{"120.231.191.24":"2026-08-22T14:40:49.067Z","223.104.72.106":"2026-11-24T03:08:44.991Z"}}
+{"downloadCount":3,"lastUpdated":"2026-11-30T03:58:45.869Z","downloadsByIp":{"120.231.191.24":"2026-08-22T14:40:49.067Z","223.104.72.106":"2026-11-24T03:08:44.991Z","111.196.243.45":"2026-11-30T03:58:45.869Z"}}
