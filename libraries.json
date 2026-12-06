@@ -1,5 +1,9 @@
 [
   {
+    "name": "HyperGSD",
+    "uri": "https://superuser-does.github.io/hypergsd/library/pluginlibrary.html"
+  },
+  {
     "name": "KooKma",
     "uri": "https://kookma.github.io/TW-PluginLibrary/library/index.html"
   },

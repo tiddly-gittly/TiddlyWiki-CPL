@@ -1,0 +1,16 @@
+[
+    {
+        "tags": "$:/tags/PluginWiki",
+        "cpl.readme": "A set of three priorities you can apply to ~HyperGSD actions and projects.\n\n| Field | Meaning |h\n| `gsd_priority` | `A` (high), `B` (medium) or `C` (low). Empty is treated as not set. |\n\nYou can configure the appearance of these priorities and set the default priority in the [[Priorities settings|$:/plugins/yan/hypergsd-priorities/ui/control-panel/priorities]].\n\n! Where priorities appear\n\n* Action and project panels\n** Option to enable in modals\n* Action and project list rows\n* Every list's ''Sort by'' control gains a ''Priority'' option\n* Every list's ''Group by'' control gains a ''Priority'' option\n\n[[HyperGSD website|https://superuser-does.github.io/hypergsd/]] · [[Plugin source code|https://github.com/superuser-does/hypergsd/tree/main/plugins/hypergsd-priorities]]",
+        "cpl.uri": "https://superuser-does.github.io/hypergsd/library/recipes/library/tiddlers/%2524%253A%252Fplugins%252Fyan%252Fhypergsd-priorities.json",
+        "cpl.title": "$:/plugins/yan/hypergsd-priorities",
+        "cpl.author": "Yannis Anthymidis",
+        "cpl.name": "HyperGSD Priorities",
+        "cpl.description": "Priorities for HyperGSD",
+        "cpl.plugin-type": "plugin",
+        "cpl.dependents": "$:/plugins/yan/hypergsd",
+        "cpl.parent-plugin": "$:/plugins/yan/hypergsd",
+        "cpl.core-version": ">=5.4.0",
+        "title": "Plugin_202612063546164"
+    }
+]
