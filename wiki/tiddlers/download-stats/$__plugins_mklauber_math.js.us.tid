@@ -1,0 +1,5 @@
+title: $:/cpl/download-stats/$__plugins_mklauber_math.js
+plugin-title: $:/plugins/mklauber/math.js
+type: application/json
+
+{"downloadCount":1,"lastUpdated":"2026-11-27T20:22:59.625Z","downloadsByIp":{"77.130.243.218":"2026-11-27T20:22:59.625Z"}}
