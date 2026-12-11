@@ -1,0 +1,5 @@
+title: $:/cpl/download-stats/$__plugins_benwebber_rfc
+plugin-title: $:/plugins/benwebber/rfc
+type: application/json
+
+{"downloadCount":3,"lastUpdated":"2026-12-10T17:03:30.525Z","downloadsByIp":{"204.25.218.130":"2026-12-10T17:03:30.525Z"}}

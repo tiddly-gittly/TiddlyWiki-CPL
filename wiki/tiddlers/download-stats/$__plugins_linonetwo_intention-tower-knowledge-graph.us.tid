@@ -1,0 +1,5 @@
+title: $:/cpl/download-stats/$__plugins_linonetwo_intention-tower-knowledge-graph
+plugin-title: $:/plugins/linonetwo/intention-tower-knowledge-graph
+type: application/json
+
+{"downloadCount":4,"lastUpdated":"2026-12-08T06:33:32.671Z","downloadsByIp":{"223.104.72.127":"2026-09-01T08:56:31.652Z","124.119.8.195":"2026-09-11T02:11:24.369Z","106.112.23.195":"2026-12-08T06:33:32.671Z"}}
