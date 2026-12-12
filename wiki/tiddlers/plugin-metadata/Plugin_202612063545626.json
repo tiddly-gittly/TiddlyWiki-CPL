@@ -1,0 +1,15 @@
+[
+    {
+        "tags": "$:/tags/PluginWiki",
+        "cpl.readme": "This is the main ~HyperGSD plugin, enabling you to manage your tasks better.\n\n~HyperGSD is highly customisable. Out of the box, it provides a two-part way of organising your work, with discrete \"Capture\" (collecting tasks) and \"Review\" (sorting and prioritising tasks) steps.\nYou can find tools for both these processes in the sidebar.\n\nThe plugin provides:\n\n* Actions (tagged <<tag-pill $:/GSD/Action>>)\n* Projects, which can contain actions or other projects (tagged <<tag-pill $:/GSD/Project>>)\n* Realms, to help compartmentalise different domains of interest. Realms are simple tags (in the format of <<tag-pill \"$:/GSD/Realm/<RealmName>\">>), with the ability to select the realm(s) you are operating in from the //Review// sidebar tab\n* Several dashboards which can be found in the \"Review\" sidebar. These are mainly composed from re-usable lists that you can configure in ~HyperGSD's list settings.\n* Cleanup dashboards\n* A platform for expansion with sub-plugins and beyond.\n\n[[HyperGSD website|https://superuser-does.github.io/hypergsd/]] · [[Plugin source code|https://github.com/superuser-does/hypergsd/tree/main/plugins/hypergsd]]",
+        "cpl.uri": "https://superuser-does.github.io/hypergsd/library/recipes/library/tiddlers/%2524%253A%252Fplugins%252Fyan%252Fhypergsd.json",
+        "cpl.title": "$:/plugins/yan/hypergsd",
+        "cpl.author": "Yannis Anthymidis",
+        "cpl.name": "HyperGSD",
+        "cpl.description": "Get Stuff Done in Hypermedia",
+        "cpl.plugin-type": "plugin",
+        "cpl.dependents": "",
+        "cpl.core-version": ">=5.4.0",
+        "title": "Plugin_202612063545626"
+    }
+]

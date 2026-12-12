@@ -1,0 +1,16 @@
+[
+    {
+        "tags": "$:/tags/PluginWiki",
+        "cpl.readme": "''~HyperGSD References'' is a sub-plugin of [[HyperGSD|$:/plugins/yan/hypergsd]] that adds the //Reference// type and lists to make references easy to review.\n\nReferences are supporting material for your projects. It is an easy way to create additional tiddlers that are in context of your project, and existing your realm(s) of interest.\n\nEach reference is tagged with <<tag-pill $:/GSD/Reference>> and can be put under a project through the `gsd_project` field.\n\nYour collected references can be viewed either in project panels, or all together in the [[GSD/References]] dashboard. As with most things in ~HyperGSD, you can filter the dashboard using your realm selector.\n\n[[HyperGSD website|https://superuser-does.github.io/hypergsd/]] · [[Plugin source code|https://github.com/superuser-does/hypergsd/tree/main/plugins/hypergsd-references]]",
+        "cpl.uri": "https://superuser-does.github.io/hypergsd/library/recipes/library/tiddlers/%2524%253A%252Fplugins%252Fyan%252Fhypergsd-references.json",
+        "cpl.title": "$:/plugins/yan/hypergsd-references",
+        "cpl.author": "Yannis Anthymidis",
+        "cpl.name": "HyperGSD References",
+        "cpl.description": "References for HyperGSD",
+        "cpl.plugin-type": "plugin",
+        "cpl.dependents": "$:/plugins/yan/hypergsd",
+        "cpl.parent-plugin": "$:/plugins/yan/hypergsd",
+        "cpl.core-version": ">=5.4.0",
+        "title": "Plugin_202612063546322"
+    }
+]

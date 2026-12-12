@@ -1,0 +1,15 @@
+[
+    {
+        "tags": "$:/tags/PluginWiki",
+        "cpl.readme": "Useful Drawers for putting things in.\nThey go in and out like anything.",
+        "cpl.uri": "https://superuser-does.github.io/hypergsd/library/recipes/library/tiddlers/%2524%253A%252Fplugins%252Feuth%252Fdrawers.json",
+        "cpl.title": "$:/plugins/euth/drawers",
+        "cpl.author": "Euthymious",
+        "cpl.name": "Drawers",
+        "cpl.description": "Useful Drawers for putting things in. They go in and out like anything.",
+        "cpl.plugin-type": "plugin",
+        "cpl.source": "https://drawers.tiddlyhost.com/",
+        "cpl.dependents": "",
+        "title": "Plugin_202612063547002"
+    }
+]
