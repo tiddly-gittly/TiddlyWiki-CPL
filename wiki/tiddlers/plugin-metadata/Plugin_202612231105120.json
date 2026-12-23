@@ -1,0 +1,16 @@
+[
+    {
+        "tags": "$:/tags/PluginWiki",
+        "cpl.readme": "Add Plandalf checkouts to a wiki you publish. The plugin has three widgets:\n\n* a Buy button that opens a checkout\n* a checkout inside a tiddler\n* a deadline timer\n\n```\n<$plandalf-checkout link=\"course\" label=\"Join now\" align=\"center\"/>\n<$plandalf-embed link=\"course\"/>\n<$plandalf-timer timer=\"spring\" frame=\"inline\"/>\n```\n\nPlandalf is a commercial service. Sellers need a Plandalf account and their own Stripe account. It's free for the first $2k in sales. The widgets load a script from Plandalf in the visitor's browser.\n\n[[Setup guide|https://plandalf.com/docs/websites/tiddlywiki]] · [[Source code|https://github.com/plandalf/tiddlywiki-plandalf]]",
+        "cpl.uri": "https://github.com/plandalf/tiddlywiki-plandalf/releases/download/v1.0.0/checkout.json",
+        "cpl.title": "$:/plugins/plandalf/checkout",
+        "cpl.author": "Plandalf",
+        "cpl.name": "Plandalf",
+        "cpl.description": "Buy buttons, checkouts and deadline timers",
+        "cpl.plugin-type": "plugin",
+        "cpl.source": "https://github.com/plandalf/tiddlywiki-plandalf",
+        "cpl.documentation": "https://plandalf.com/docs/websites/tiddlywiki",
+        "cpl.dependents": "",
+        "title": "Plugin_202612231105120"
+    }
+]
