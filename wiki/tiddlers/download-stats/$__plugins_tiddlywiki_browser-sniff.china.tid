@@ -1,0 +1,5 @@
+title: $:/cpl/download-stats/$__plugins_tiddlywiki_browser-sniff
+plugin-title: $:/plugins/tiddlywiki/browser-sniff
+type: application/json
+
+{"downloadCount":1,"lastUpdated":"2026-12-28T13:37:03.861Z","downloadsByIp":{"114.224.158.27":"2026-12-28T13:37:03.861Z"}}
