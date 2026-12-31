@@ -1,0 +1,5 @@
+title: $:/cpl/download-stats/$__plugins_EvidentlyCube_AutoComplete
+plugin-title: $:/plugins/EvidentlyCube/AutoComplete
+type: application/json
+
+{"downloadCount":1,"lastUpdated":"2026-12-30T00:00:55.408Z","downloadsByIp":{"150.243.209.72":"2026-12-30T00:00:55.408Z"}}

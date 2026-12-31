@@ -2,4 +2,4 @@ title: $:/cpl/download-stats/$__plugins_linonetwo_tw-calendar
 plugin-title: $:/plugins/linonetwo/tw-calendar
 type: application/json
 
-{"downloadCount":5,"lastUpdated":"2026-12-21T05:05:46.996Z","downloadsByIp":{"134.238.82.175":"2026-12-21T05:05:46.996Z","120.231.191.24":"2026-08-15T06:49:06.901Z"}}
+{"downloadCount":6,"lastUpdated":"2026-12-31T01:50:34.670Z","downloadsByIp":{"134.238.82.175":"2026-12-21T05:05:46.996Z","120.231.191.24":"2026-08-15T06:49:06.901Z","1.20.174.97":"2026-12-31T01:50:34.670Z"}}
